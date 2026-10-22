@@ -20,7 +20,7 @@
 {
     "name": "Website Sale UX",
     "category": "base.module_category_knowledge_management",
-    "version": "19.0.1.1.0",
+    "version": "19.0.1.4.0",
     "author": "ADHOC SA",
     "website": "www.adhoc.com.ar",
     "license": "AGPL-3",
@@ -41,6 +41,10 @@
     "assets": {
         "website.website_builder_assets": [
             "website_sale_ux/static/src/website_builder/**/*",
+        ],
+        "web.assets_frontend": [
+            "website_sale_ux/static/src/scss/product_tile.scss",
+            "website_sale_ux/static/src/scss/products_categories_list.scss",
         ],
     },
     "installable": True,

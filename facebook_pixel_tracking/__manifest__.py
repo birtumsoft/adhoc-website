@@ -20,7 +20,7 @@
 {
     "name": "Facebook Pixel Tracking",
     "category": "website",
-    "version": "19.0.1.0.0",
+    "version": "19.0.1.2.0",
     "author": "ADHOC SA",
     "website": "www.adhoc.com.ar",
     "license": "AGPL-3",
@@ -28,6 +28,7 @@
         "website_sale_advanced_tracking",
     ],
     "data": [
+        "data/ir_cron.xml",
         "views/res_config_settings_view.xml",
         "views/website_templates.xml",
     ],
